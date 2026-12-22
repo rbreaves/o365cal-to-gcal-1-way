@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "project_id": "github.com/rbreaves/o365cal-to-gcal-1-way",
+  "name": "o365cal-to-gcal-1-way",
+  "stages": [
+    "backlog",
+    "next",
+    "in_progress",
+    "testing",
+    "done"
+  ],
+  "qa": "optional"
+}
